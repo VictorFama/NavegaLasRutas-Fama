@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
+import "./ItemDetailContainer.css";
 import ProductCardDetail from "../../ui/product-card-detail/ProductCardDetail";
 
 const ItemDetailContainer = () => {
@@ -25,8 +26,9 @@ const ItemDetailContainer = () => {
 
 
     return(
-        <div>
-                <ProductCardDetail product={product} />
+        <div className="container mt-4 contenedor-itemdetail">
+          <h2 className="text-center mb-4">Detalle del producto</h2>
+          <ProductCardDetail product={product} />
         </div>
     )
 }

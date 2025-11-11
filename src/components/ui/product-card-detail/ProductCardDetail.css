@@ -1,12 +1,12 @@
 .product-card-detail {
   margin-top: 30px;
-    width: 100%;
-    border-radius: 0.75rem;
-    overflow: hidden;
-    border: 1px solid #3A3F4B;
-    background-color: #343A46;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    padding: 0px;
+  width: 100%;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  border: 1px solid #3A3F4B;
+  background-color: #343A46;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 0px;
 }
 
 .product-card-detail-img {

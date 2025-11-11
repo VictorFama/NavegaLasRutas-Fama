@@ -33,23 +33,12 @@ const Navbar = () => {
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav me-auto mb-2 mb-lg-0">
             <li className="nav-item">
-              <NavLink
-                to="/"
-                className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
-              >
-                Inicio
-              </NavLink>
+              <NavLink to="/" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}> Inicio </NavLink>
             </li>
             <li className="nav-item">
-              <NavLink
-                to="/itemlist"
-                className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
-              >
-                Productos
-              </NavLink>
+              <NavLink to="/itemlist" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}> Productos </NavLink>
             </li>
           </ul>
-
           <div className="d-flex">
             <CartWidget />
           </div>
